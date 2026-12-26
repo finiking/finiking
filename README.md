@@ -5,7 +5,7 @@
 I work on [OP Studio](https://github.com/ZSeven-W/op-studio), [DSH Game Studio](https://github.com/ZSeven-W/dsh-game-studio) and [Craft Flow](https://github.com/ZSeven-W/craft-flow) with the team at [ZSeven](https://github.com/ZSeven-W).
 
 <p align="center">
-  <a href="https://github.com/ZSeven-W/op-studio"><picture><source media="(max-width: 860px)" srcset="assets/op-studio-mobile.webp"><img alt="OP Studio — UI, motion and 3D on one canvas. Design with AI agents. A mobile prototype connects to a pagoda on a floating island." width="48%" src="assets/op-studio.webp"></picture></a>&ensp;<a href="https://github.com/ZSeven-W/dsh-game-studio"><picture><source media="(max-width: 860px)" srcset="assets/studio-mobile.webp"><img alt="DSH Game Studio — Describe a game, play it, then change the rules. A red panda runs through bamboo." width="48%" src="assets/studio.webp"></picture></a>
+  <a href="https://github.com/ZSeven-W/op-studio"><picture><source media="(max-width: 860px)" srcset="assets/op-studio-mobile.webp"><img alt="OP Studio — UI, motion and 3D on one canvas. Design with AI agents. A mobile prototype connects to a pagoda on a floating island." width="48%" src="assets/op-studio.webp"></picture></a>&ensp;<a href="https://github.com/ZSeven-W/dsh-game-studio"><picture><source media="(max-width: 860px)" srcset="assets/dsh-game-studio-mobile.webp"><img alt="DSH Game Studio — One prompt. A playable game. A red panda on a floating bamboo island beside a gameplay preview." width="48%" src="assets/dsh-game-studio.webp"></picture></a>
 </p>
 
 <p align="center">

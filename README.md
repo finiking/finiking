@@ -2,10 +2,10 @@
 
 ### I build tools for people who create with AI.
 
-I work on [OpenPencil](https://github.com/ZSeven-W/openpencil), [DSH Game Studio](https://github.com/ZSeven-W/dsh-game-studio) and [Craft Flow](https://github.com/ZSeven-W/craft-flow) with the team at [ZSeven](https://github.com/ZSeven-W).
+I work on [OP Studio](https://github.com/ZSeven-W/op-studio), [DSH Game Studio](https://github.com/ZSeven-W/dsh-game-studio) and [Craft Flow](https://github.com/ZSeven-W/craft-flow) with the team at [ZSeven](https://github.com/ZSeven-W).
 
 <p align="center">
-  <a href="https://github.com/ZSeven-W/openpencil"><picture><source media="(max-width: 860px)" srcset="assets/pencil-mobile.webp"><img alt="OpenPencil — Turn a prompt into editable layers on a canvas. A three-screen travel app in the editor." width="48%" src="assets/pencil.webp"></picture></a>&ensp;<a href="https://github.com/ZSeven-W/dsh-game-studio"><picture><source media="(max-width: 860px)" srcset="assets/studio-mobile.webp"><img alt="DSH Game Studio — Describe a game, play it, then change the rules. A red panda runs through bamboo." width="48%" src="assets/studio.webp"></picture></a>
+  <a href="https://github.com/ZSeven-W/op-studio"><picture><source media="(max-width: 860px)" srcset="assets/op-studio-mobile.webp"><img alt="OP Studio — UI, motion and 3D on one canvas. Design with AI agents. A mobile prototype connects to a pagoda on a floating island." width="48%" src="assets/op-studio.webp"></picture></a>&ensp;<a href="https://github.com/ZSeven-W/dsh-game-studio"><picture><source media="(max-width: 860px)" srcset="assets/studio-mobile.webp"><img alt="DSH Game Studio — Describe a game, play it, then change the rules. A red panda runs through bamboo." width="48%" src="assets/studio.webp"></picture></a>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@ I work on [OpenPencil](https://github.com/ZSeven-W/openpencil), [DSH Game Studio
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZSeven-W/rish-app"><picture><source media="(max-width: 860px) and (prefers-color-scheme: dark)" srcset="assets/rish-app-mobile-dark.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/rish-app-dark.webp"><source media="(max-width: 860px)" srcset="assets/rish-app-mobile.webp"><img alt="Rish App — Your pocket agent for chats and local files on iOS and Android." width="48%" src="assets/rish-app.webp"></picture></a>&ensp;<a href="https://github.com/ZSeven-W/jian"><picture><source media="(max-width: 860px) and (prefers-color-scheme: dark)" srcset="assets/jian-mobile-dark.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/jian-dark.webp"><source media="(max-width: 860px)" srcset="assets/jian-mobile.webp"><img alt="Jian — Turn an OpenPencil file into a native app with Rust." width="48%" src="assets/jian.webp"></picture></a>
+  <a href="https://github.com/ZSeven-W/rish-app"><picture><source media="(max-width: 860px) and (prefers-color-scheme: dark)" srcset="assets/rish-app-mobile-dark.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/rish-app-dark.webp"><source media="(max-width: 860px)" srcset="assets/rish-app-mobile.webp"><img alt="Rish App — Your pocket agent for chats and local files on iOS and Android." width="48%" src="assets/rish-app.webp"></picture></a>&ensp;<a href="https://github.com/ZSeven-W/jian"><picture><source media="(max-width: 860px) and (prefers-color-scheme: dark)" srcset="assets/jian-op-studio-mobile-dark.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/jian-op-studio-dark.webp"><source media="(max-width: 860px)" srcset="assets/jian-op-studio-mobile.webp"><img alt="Jian — Turn an OP Studio file into a native app with Rust." width="48%" src="assets/jian-op-studio.webp"></picture></a>
 </p>
 
 ### Creative playground
